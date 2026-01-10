@@ -35,7 +35,8 @@ This project focuses on analyzing retail sales data to identify trends, patterns
 ---
 
 ## 📈 Dashboard Preview
-https://github.com/Mahiisss/Superstore_Analytics_Dashboard-1/blob/main/dashboards/Sales%20Dashboard.png
+![Sales Dashboard](dashboards/Sales%20Dashboard.png)
+
 
 ---
 
@@ -49,6 +50,14 @@ https://github.com/Mahiisss/Superstore_Analytics_Dashboard-1/blob/main/dashboard
 ---
 
 ## 🗂️ Repository Structure
+
+Superstore_Analytics_Dashboard-1/
+│
+├── dashboards/       → Power BI dashboard files
+├── SQL/              → SQL analysis queries
+├── dataset/          → Raw dataset files
+└── README.md         → Project documentation
+
 
 
 
