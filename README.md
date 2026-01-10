@@ -1,6 +1,6 @@
 # 🛒 Superstore Analytics Dashboard
 
-An end-to-end data analytics project built using **Power BI and SQL** to extract business insights from Superstore sales data.
+An end-to-end data analytics project built using **Power BI** and **SQL** to extract business insights from Superstore sales data.
 
 ---
 
@@ -8,11 +8,11 @@ An end-to-end data analytics project built using **Power BI and SQL** to extract
 
 This project focuses on analyzing retail sales data to identify trends, patterns, and performance metrics that help businesses make informed decisions.
 
-Key objectives:
-- Analyze overall sales & profit
-- Identify top-performing products & regions
-- Understand customer behavior
-- Highlight improvement opportunities
+### Key Objectives
+- Analyze overall sales & profit  
+- Identify top-performing products & regions  
+- Understand customer behavior  
+- Highlight improvement opportunities  
 
 ---
 
@@ -21,10 +21,7 @@ Key objectives:
 - **Power BI** – Interactive dashboards & data visualization  
 - **SQL** – Data querying and transformation  
 - **Excel / CSV** – Data source  
-- **GitHub** – Version control & project sharing
-
----
-
+- **GitHub** – Version control & project sharing  
 
 ---
 
@@ -33,7 +30,7 @@ Key objectives:
 - Identified high-revenue and low-profit product categories  
 - Analyzed regional performance and growth trends  
 - Evaluated customer segments for business targeting  
-- Detected loss-making products and optimization areas
+- Detected loss-making products and optimization areas  
 
 ---
 
@@ -48,7 +45,20 @@ Key objectives:
 1. Download the dataset from the **dataset** folder  
 2. Execute SQL queries from the **SQL** folder  
 3. Open the Power BI file from **dashboards**  
-4. Explore insights using interactive filters
+4. Explore insights using interactive filters  
+
+---
+
+## 🗂️ Repository Structure
+
+
+Superstore_Analytics_Dashboard-1/
+├── dashboards/ → Power BI dashboard files
+├── SQL/ → SQL analysis queries
+├── dataset/ → Raw dataset files
+└── README.md → Project documentation
+
+
 
 ---
 
@@ -62,11 +72,4 @@ GitHub: https://github.com/Mahiisss
 
 ## ⭐ If you find this project useful, give it a star!
 
-
-## 🗂️ Repository Structure
-Superstore_Analytics_Dashboard-1/
-├── dashboards/ → Power BI dashboard files
-├── SQL/ → SQL analysis queries
-├── dataset/ → Raw dataset files
-└── README.md → Project documentation
 
