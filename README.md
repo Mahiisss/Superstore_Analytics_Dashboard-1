@@ -35,8 +35,7 @@ This project focuses on analyzing retail sales data to identify trends, patterns
 ---
 
 ## 📈 Dashboard Preview
-
-*(Add screenshots here for better presentation)*
+https://github.com/Mahiisss/Superstore_Analytics_Dashboard-1/blob/main/dashboards/Sales%20Dashboard.png
 
 ---
 
