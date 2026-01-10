@@ -51,13 +51,6 @@ https://github.com/Mahiisss/Superstore_Analytics_Dashboard-1/blob/main/dashboard
 ## 🗂️ Repository Structure
 
 
-Superstore_Analytics_Dashboard-1/
-├── dashboards/ → Power BI dashboard files
-├── SQL/ → SQL analysis queries
-├── dataset/ → Raw dataset files
-└── README.md → Project documentation
-
-
 
 ---
 
